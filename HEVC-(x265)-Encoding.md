@@ -4,7 +4,7 @@ The `ffmpeg` `x265` `preset` determines how fast the encoding process will be. i
 
 Because that [the visual quality are the same](https://trac.ffmpeg.org/wiki/Encode/H.265), so there is no need to go for the slower options, because you won't be gaining anything but for the final file size. Therefore, check for yourself the above result file sizes and the conversion times, then pick a preset level you feel comfortable. The following present the same data of above first two list in graphs. Click on them each to bring up bigger and most importantly, interactive graph.
 
-[![preset small](../preset-small.png)](https://fiddle.jshell.net/cL2q5p1z/3/show/ "Preset Small")
+[![preset small](../raw/master/preset-small.png)](https://fiddle.jshell.net/cL2q5p1z/3/show/ "Preset Small")
 
 [![preset large](../preset-large.png)](https://fiddle.jshell.net/nfLfd9p6/show/ "Preset Large")
 
