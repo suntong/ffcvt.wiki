@@ -60,3 +60,12 @@ Similarly, we can trim down the audio file like below.
 
     $ ffmpeg -i audio.mp3 -ss 00:01:54 -t 00:06:53 -c copy output.mp3
 
+#### Trim a media file by start and stop times using ffcvt
+
+    $ ffcvt -f tears_of_steel_720p.mov -force -o ' -t 30'
+
+(Note the space before `-t` is necessary)  
+or, 
+
+    $ ffcvt -f tears_of_steel_720p.mov -force -- -ss 00:01:50 -t 30
+
