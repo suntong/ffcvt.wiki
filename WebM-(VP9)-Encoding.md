@@ -27,22 +27,56 @@ Alas, AV1 is not yet mature enough -- it beats both HEVC and VP9 by around
 
 ## Official Sites
 
-### VP9 Encoding Guide
+### From webmproject/ffmpeg
+
+**FFmpeg and VP9 Encoding Guide** 
+https://trac.ffmpeg.org/wiki/Encode/VP9
 
 **VP9 Encoding Guide**  
 http://wiki.webmproject.org/ffmpeg/vp9-encoding-guide
 
-### VP9 Video Encoding
+**VP8 Encode Parameter Guide**
+https://www.webmproject.org/docs/encoder-parameters/
+
+
+### From google
+
+**VP9 Encoding Guide**
+https://sites.google.com/a/webmproject.org/wiki/ffmpeg/vp9-encoding-guide
 
 **VP9 Video Encoding**  
 https://developers.google.com/media/vp9/
 
+**Recommended Settings for VOD**
+https://developers.google.com/media/vp9/settings/vod/
 
 ## The CRF Encoding
 
+### [constant quality (CQ) mode](https://trac.ffmpeg.org/wiki/Encode/VP9#constantq)
+
+> There's a constant quality (CQ) mode (like CRF in the x264 encoder) that will ensure that every frame gets the number of bits it deserves to achieve a certain (perceptual) quality level, rather than forcing the stream to have an average bit rate. This results in better overall quality. _If you do not care about (precisely controlling) the file size, this should be your method of choice_.
+
+To trigger this mode, you must use a combination of `-crf` and `-b:v 0`. `-b:v` MUST be `0`.
+
 ### [Constant Rate Factor](https://gist.github.com/Vestride/278e13915894821e1d6f)
 
-This method allows the encoder to attempt to achieve a certain output quality for the whole file when output file size is of less importance. This provides maximum compression efficiency with a single pass. Each frame gets the bitrate it needs to keep the requested quality level. The downside is that you can't tell it to get a specific filesize or not go over a specific size or bitrate.
+> This method allows the encoder to attempt to achieve a certain output quality for the whole file when output file size is of less importance. This provides maximum compression efficiency with a single pass. Each frame gets the bitrate it needs to keep the requested quality level. The downside is that you can't tell it to get a specific filesize or not go over a specific size or bitrate.
+
+### [Maximum quality level](https://developers.google.com/media/vp9/settings/vod/#recommended_settings)
+
+In CQ mode, you will also set the maximum quality level. The following quality levels are recommended for file-based VP9 encoding:
+
+|Frame Height |	Target Quality (CQ) |
+| --- | ---          |
+| 240	| 37 |
+| 360	| 36 |
+| 480	| 34 (LQ) or 33 (MQ) |
+| 720	| 32 |
+| 1080	| 31 |
+| 1440	| 24 |
+| 2160	| 15 |
+
+In FFMpeg, quality is set with the `-crf` command. For example, to set the quality to 33 you would use the command `-crf 33`.
 
 ### CRF Comparison
 
