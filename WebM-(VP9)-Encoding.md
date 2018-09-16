@@ -17,7 +17,9 @@ Also,
 
 the list of client setups that support HEVC is nearly identical to the list of those that don't support Opus. And yeah, Opus is massively better than AAC.
 
-So it would be a much better idea to use VP9 rather than HEVC in `ffcvt`. However, because [VP9](https://developers.google.com/media/vp9/) encoders took longer to mature than HEVC, so when `ffcvt` was initially developed, only HEVC was mature enough to be usable. Now is the time to use VP9 in `ffcvt` by default instead.
+So it would be a much better idea to use VP9 rather than HEVC in `ffcvt`. However, because [VP9](https://developers.google.com/media/vp9/) encoders took longer to mature than HEVC, so when `ffcvt` was initially developed, only HEVC was mature enough to be usable. Now is the time to use VP9 in `ffcvt` by default instead, because [as of today](https://developers.google.com/media/vp9/), 
+
+> VP9 decoding is supported on over 2 billion end points including Chrome, Opera, Edge, Firefox and Android devices, as well as millions of smart TVs.
 
 Alas, AV1 is not yet mature enough -- it beats both HEVC and VP9 by around
 25% even in its early state.
