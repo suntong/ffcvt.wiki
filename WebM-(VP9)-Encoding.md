@@ -46,6 +46,36 @@ This method allows the encoder to attempt to achieve a certain output quality fo
 
 ### CRF Comparison
 
+The following is the result of compressing [Tears of Steel](https://mango.blender.org/download/) with VP9 using various CRF values, gathered straight from `ffcvt` transcoding output, e.g.:
+
+```
+== Transcoding: tears_of_steel_720p.mov
+] -i tears_of_steel_720p.mov -c:a libopus -b:a 64k -c:v libvpx-vp9 -b:v 0 -crf 30 -y tears_of_steel_720p_.webm
+                 
+Done.            
+Org Size: 363455 KB
+New Size: 171209 KB
+Saved:    52% with 192246 KB
+Time: 1h51m11.978079491s at 2018-09-15 21:04:51
+                 
+                 
+Transcoding completed in 1h51m11.978226691s
+Org Size: 354 MB 
+New Size: 167 MB 
+Saved:    52%    
+```
+
+The original file is the **HD 720p** (mov, 2.0) version, tears_of_steel_720p.mov, **354** MB in size. 
+
+| CRF | Compress to Size | Saved | Time |
+| --- | ---          | ---       | --- |
+| 30 | 167 | 52% | 1h51m12 | 
+| 33 | 133 | 62% | 1h44m5 | 
+| 37 | 110 | 69% | 1h40m |
+| 40 | 79 | 77% | 1h34m31 |
+| 43 | 64 | 81% | 1h32m21 |
+| 46 | 51 | 85% | 1h28m50 |
+
 The following present the `crf` comparison data from above list in graph. Click on it to bring up the bigger and interactive graph.
 
 
