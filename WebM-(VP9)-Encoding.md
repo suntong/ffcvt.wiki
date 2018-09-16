@@ -29,25 +29,25 @@ Alas, AV1 is not yet mature enough -- it beats both HEVC and VP9 by around
 
 ### From webmproject/ffmpeg
 
-**FFmpeg and VP9 Encoding Guide** 
+**FFmpeg and VP9 Encoding Guide**  
 https://trac.ffmpeg.org/wiki/Encode/VP9
 
 **VP9 Encoding Guide**  
 http://wiki.webmproject.org/ffmpeg/vp9-encoding-guide
 
-**VP8 Encode Parameter Guide**
+**VP8 Encode Parameter Guide**  
 https://www.webmproject.org/docs/encoder-parameters/
 
 
 ### From google
 
-**VP9 Encoding Guide**
+**VP9 Encoding Guide**  
 https://sites.google.com/a/webmproject.org/wiki/ffmpeg/vp9-encoding-guide
 
 **VP9 Video Encoding**  
 https://developers.google.com/media/vp9/
 
-**Recommended Settings for VOD**
+**Recommended Settings for VOD**  
 https://developers.google.com/media/vp9/settings/vod/
 
 ## The CRF Encoding
