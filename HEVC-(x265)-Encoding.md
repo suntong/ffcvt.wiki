@@ -61,6 +61,12 @@ so as to avoid specifying it each time when invoking `ffcvt`.
 
 ## The CRF Comparison
 
+### [Constant Rate Factor](https://gist.github.com/Vestride/278e13915894821e1d6f)
+
+This method allows the encoder to attempt to achieve a certain output quality for the whole file when output file size is of less importance. This provides maximum compression efficiency with a single pass. Each frame gets the bitrate it needs to keep the requested quality level. The downside is that you can't tell it to get a specific filesize or not go over a specific size or bitrate.
+
+### CRF Comparison
+
 The following present the `crf` comparison data from above list in graph. Click on it to bring up the bigger and interactive graph.
 
 [![CRF Comparison](../raw/master/video-crf.png)](https://fiddle.jshell.net/nfLfd9p6/1/show/ "CRF Comparison")
