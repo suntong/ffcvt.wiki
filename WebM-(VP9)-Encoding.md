@@ -67,7 +67,7 @@ Saved:    52%
 
 The original file is the **HD 720p** (mov, 2.0) version, tears_of_steel_720p.mov, **354** MB in size. 
 
-| CRF | Compress to Size | Saved | Time |
+| CRF | New Size | Saved | Time |
 | --- | ---          | ---       | --- |
 | 30 | 167 | 52% | 1h51m12 | 
 | 33 | 133 | 62% | 1h44m5 | 
