@@ -55,7 +55,7 @@ https://developers.google.com/media/vp9/settings/vod/
 
 > There's a constant quality (CQ) mode (like CRF in the x264 encoder) that will ensure that every frame gets the number of bits it deserves to achieve a certain (perceptual) quality level, rather than forcing the stream to have an average bit rate. This results in better overall quality. _If you do not care about (precisely controlling) the file size, this should be your method of choice_.
 > 
-> To trigger this mode, you must use a combination of `-crf` and `-b:v 0`. `-b:v` MUST be `0`.
+> To trigger this mode, you must use a combination of `-crf` and `-b:v 0`. `-b:v` **MUST** be `0`.
 
 ### [Constant Rate Factor](https://gist.github.com/Vestride/278e13915894821e1d6f)
 
@@ -76,6 +76,26 @@ https://developers.google.com/media/vp9/settings/vod/
 | 2160	| 15 |
 
 > In FFMpeg, quality is set with the `-crf` command. For example, to set the quality to 33 you would use the command `-crf 33`.
+
+### CRF Guide
+
+**CRF Guide (Constant Rate Factor in x264 and x265)**  
+https://slhck.info/video/2017/02/24/crf-guide.html
+
+**Understanding Rate Control Modes (x264, x265, vpx)**  
+https://slhck.info/video/2017/03/01/rate-control.html
+
+Very good articles!
+
+**CRF Guide**  
+http://williamyaps.blogspot.com/2017/01/ffmpeg-encoding-h264-decrease-size.html
+
+> CRF stands for Constant Rate Factor, x264’s best single-pass encoding method.
+> 
+>  Quick Summary: What is the Constant Rate Factor?
+> 
+> The Constant Rate Factor (CRF) is the default quality setting for the x264 encoder. You can set the values between 0 and 51, where lower values would result in better quality (at the expense of higher file sizes). Sane values are between 18 and 28. The default for x264 is 23, so you can use this as a starting point.
+> If you're unsure about what CRF to use, begin with 23 and change it according to your subjective impression of the output. Is the quality good enough? No? Then set a lower CRF. Is the file size too high? Choose a higher CRF. A change of ±6 should result in about half/double the file size, although your results might vary.
 
 ### CRF Comparison
 
