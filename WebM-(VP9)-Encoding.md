@@ -52,7 +52,7 @@ https://developers.google.com/media/vp9/settings/vod/
 
 ## The CRF Encoding
 
-### [constant quality (CQ) mode](https://trac.ffmpeg.org/wiki/Encode/VP9#constantq)
+### [Constant quality (CQ) mode](https://trac.ffmpeg.org/wiki/Encode/VP9#constantq)
 
 > There's a constant quality (CQ) mode (like CRF in the x264 encoder) that will ensure that every frame gets the number of bits it deserves to achieve a certain (perceptual) quality level, rather than forcing the stream to have an average bit rate. This results in better overall quality. _If you do not care about (precisely controlling) the file size, this should be your method of choice_.
 > 
@@ -62,7 +62,7 @@ https://developers.google.com/media/vp9/settings/vod/
 
 > This method allows the encoder to attempt to achieve a certain output quality for the whole file when output file size is of less importance. This provides maximum compression efficiency with a single pass. Each frame gets the bitrate it needs to keep the requested quality level. The downside is that you can't tell it to get a specific filesize or not go over a specific size or bitrate.
 
-### [Maximum quality level](https://developers.google.com/media/vp9/settings/vod/#recommended_settings)
+### [CRF and Frame Height](https://developers.google.com/media/vp9/settings/vod/#recommended_settings)
 
 > In CQ mode, you will also set the maximum quality level. The following quality levels are recommended for file-based VP9 encoding:
 
@@ -114,4 +114,4 @@ The following present the `crf` comparison data from above list in graph. Clicki
 
 [![CRF Comparison](https://i.stack.imgur.com/QUrWV.png)](https://fiddle.jshell.net/1j7d9Loc/4/show/ "CRF Comparison")
 
-As for the results, [because](https://trac.ffmpeg.org/wiki/Encode/YouTube) _"YouTube, Vimeo, and other similar sites will re-encode anything you give it"_, I cannot upload them to anywhere without it being distorted. However, when I looked at the transcoded files myself, even the `-crf 46` one looks pretty amazing -- no obvious artifact found in the result file, despite it is merely **14.6%** of the original size! That's very impressive to me. 
+As for the results, [because](https://trac.ffmpeg.org/wiki/Encode/YouTube) _"YouTube, Vimeo, and other similar sites will re-encode anything you give it"_, I cannot upload them to anywhere without it being distorted. However, when I looked at the result files myself,  transcoded from the above **HD 720p** (mov, 2.0) version of [Tears of Steel](https://mango.blender.org/download/) (Video: h264, 1280x534, 3857kb/s, 24fps, 24tbr, 24tbn, 48tbc), even the `-crf 46` one looks pretty amazing -- no obvious artifact found in the result file, despite it is merely **14.6%** of the original size! That's very impressive to me. 
