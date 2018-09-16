@@ -55,8 +55,8 @@ https://developers.google.com/media/vp9/settings/vod/
 ### [constant quality (CQ) mode](https://trac.ffmpeg.org/wiki/Encode/VP9#constantq)
 
 > There's a constant quality (CQ) mode (like CRF in the x264 encoder) that will ensure that every frame gets the number of bits it deserves to achieve a certain (perceptual) quality level, rather than forcing the stream to have an average bit rate. This results in better overall quality. _If you do not care about (precisely controlling) the file size, this should be your method of choice_.
-
-To trigger this mode, you must use a combination of `-crf` and `-b:v 0`. `-b:v` MUST be `0`.
+> 
+> To trigger this mode, you must use a combination of `-crf` and `-b:v 0`. `-b:v` MUST be `0`.
 
 ### [Constant Rate Factor](https://gist.github.com/Vestride/278e13915894821e1d6f)
 
@@ -64,9 +64,9 @@ To trigger this mode, you must use a combination of `-crf` and `-b:v 0`. `-b:v` 
 
 ### [Maximum quality level](https://developers.google.com/media/vp9/settings/vod/#recommended_settings)
 
-In CQ mode, you will also set the maximum quality level. The following quality levels are recommended for file-based VP9 encoding:
+> In CQ mode, you will also set the maximum quality level. The following quality levels are recommended for file-based VP9 encoding:
 
-|Frame Height |	Target Quality (CQ) |
+> |Frame Height |	Target Quality (CQ) |
 | --- | ---          |
 | 240	| 37 |
 | 360	| 36 |
@@ -76,7 +76,7 @@ In CQ mode, you will also set the maximum quality level. The following quality l
 | 1440	| 24 |
 | 2160	| 15 |
 
-In FFMpeg, quality is set with the `-crf` command. For example, to set the quality to 33 you would use the command `-crf 33`.
+> In FFMpeg, quality is set with the `-crf` command. For example, to set the quality to 33 you would use the command `-crf 33`.
 
 ### CRF Comparison
 
