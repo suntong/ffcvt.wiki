@@ -66,7 +66,7 @@ https://developers.google.com/media/vp9/settings/vod/
 
 > In CQ mode, you will also set the maximum quality level. The following quality levels are recommended for file-based VP9 encoding:
 
-> |Frame Height |	Target Quality (CQ) |
+|Frame Height |	Target Quality (CQ) |
 | --- | ---          |
 | 240	| 37 |
 | 360	| 36 |
