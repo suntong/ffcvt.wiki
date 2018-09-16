@@ -76,6 +76,6 @@ The original file is the **HD 720p** (mov, 2.0) version, tears_of_steel_720p.mov
 | 43 | 64 | 81% | 1h32m21 |
 | 46 | 51 | 85% | 1h28m50 |
 
-The following present the `crf` comparison data from above list in graph. Clicking on it to bring up the  interactive graph.
+The following present the `crf` comparison data from above list in graph. Clicking on it to bring up the  [interactive graph](https://fiddle.jshell.net/1j7d9Loc/1/show/).
 
-[![CRF Comparison](https://i.stack.imgur.com/QUrWV.png)](https://fiddle.jshell.net/1j7d9Loc/1//show/ "CRF Comparison")
+[![CRF Comparison](https://i.stack.imgur.com/QUrWV.png)](https://fiddle.jshell.net/1j7d9Loc/4/show/ "CRF Comparison")
