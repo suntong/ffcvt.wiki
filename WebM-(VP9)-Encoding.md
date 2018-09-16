@@ -32,7 +32,7 @@ Alas, AV1 is not yet mature enough -- it beats both HEVC and VP9 by around
 **VP9 Encoding Guide**  
 http://wiki.webmproject.org/ffmpeg/vp9-encoding-guide
 
-## VP9 Video Encoding
+### VP9 Video Encoding
 
 **VP9 Video Encoding**  
 https://developers.google.com/media/vp9/
