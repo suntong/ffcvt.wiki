@@ -79,3 +79,5 @@ The original file is the **HD 720p** (mov, 2.0) version, tears_of_steel_720p.mov
 The following present the `crf` comparison data from above list in graph. Clicking on it to bring up the  [interactive graph](https://fiddle.jshell.net/1j7d9Loc/1/show/).
 
 [![CRF Comparison](https://i.stack.imgur.com/QUrWV.png)](https://fiddle.jshell.net/1j7d9Loc/4/show/ "CRF Comparison")
+
+As for the results, [because](https://trac.ffmpeg.org/wiki/Encode/YouTube) _"YouTube, Vimeo, and other similar sites will re-encode anything you give it"_, I cannot upload them to anywhere without it being distorted. However, when I looked at the transcoded files myself, even the `-crf 46` one looks pretty amazing -- no obvious artifact found in the result file, despite it is merely **14.6%** of the original size! That's very impressive to me. 
