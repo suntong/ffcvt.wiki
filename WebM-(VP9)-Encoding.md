@@ -22,8 +22,7 @@ So it would be a much better idea to use VP9 rather than HEVC in `ffcvt`. Howeve
 > VP9 decoding is supported on over 2 billion end points including Chrome, Opera, Edge, Firefox and Android devices, as well as millions of smart TVs.
 
 Alas, AV1 is not yet mature enough -- it beats both HEVC and VP9 by around
-25% even in its early state.
-
+25% even in its early state. However, as of today, AV1 encoding is still _"very slow in comparison to VP9 or H.264, and considered experimental at this stage"_.
 
 ## Official Sites
 
