@@ -99,7 +99,7 @@ http://williamyaps.blogspot.com/2017/01/ffmpeg-encoding-h264-decrease-size.html
 
 ### CRF Comparison
 
-The following is the result of compressing [Tears of Steel](https://mango.blender.org/download/) with VP9 using various CRF values, gathered straight from `ffcvt` transcoding output, e.g.:
+The following are the results of compressing [Tears of Steel](https://mango.blender.org/download/) with VP9 using various CRF values, gathered straight from `ffcvt` transcoding output, e.g.:
 
 ```
 == Transcoding: tears_of_steel_720p.mov
@@ -133,16 +133,18 @@ The following present the `crf` comparison data from above list in graph. Clicki
 
 [![CRF Comparison](https://i.stack.imgur.com/QUrWV.png)](https://fiddle.jshell.net/1j7d9Loc/4/show/ "CRF Comparison")
 
-As for the results, [because](https://trac.ffmpeg.org/wiki/Encode/YouTube) _"YouTube, Vimeo, and other similar sites will re-encode anything you give it"_, I cannot upload them to anywhere without it being distorted. However, when I looked at the result files myself,  transcoded from the above **HD 720p** (mov, 2.0) version of [Tears of Steel](https://mango.blender.org/download/) (Video: h264, 1280x534, 3857kb/s, 24fps, 24tbr, 24tbn, 48tbc), even the `-crf 46` one looks pretty amazing -- no obvious artifact found in the result file, despite it is merely **14.6%** of the original size! That's very impressive to me. 
+As for the results, [because](https://trac.ffmpeg.org/wiki/Encode/YouTube) _"YouTube, Vimeo, and other similar sites will re-encode anything you give it"_, I cannot upload them to anywhere without it being distorted. However, when I looked at the result files myself,  transcoded from the above HD 720p (mov, 2.0) version of [Tears of Steel](https://mango.blender.org/download/) (Video: h264, 1280x534, 3857kb/s, 24fps, 24tbr, 24tbn, 48tbc), even the `-crf 46` one looks pretty amazing -- no obvious artifact found in the result file, despite it is merely **14.6%** of the original size! That's very impressive to me. 
 
 ## [Speed Settings](https://developers.google.com/media/vp9/the-basics/#quality_and_speed_settings)
 
 > Compressing video is a trade-off between the quality of the output, and the amount of time it takes to create it. Generally speaking, you can always get higher quality by allowing more time to encode, but the time required to get the highest possible quality may be impractical.
 >
-> **-quality**	May be set to good, best, or realtime
+> **-quality**	May be set to good, best, or realtime  
 > **-speed**	This parameter has different meanings depending upon whether quality is set to good or realtime. Speed settings 0-4 apply for VoD in good and best, with 0 being the highest quality and 4 being the lowest. Realtime valid values are 5-8; lower numbers mean higher quality
 >
 > Your choices for quality and speed settings may vary depending upon resolution and available processing power. A full set of recommendations can be found in [Recommended Settings](https://developers.google.com/media/vp9/settings/vod/).
+
+The following are the results of compressing the above HD 720p (mov, 2.0) version of [Tears of Steel](https://mango.blender.org/download/) with VP9 using CRF 46. So we can see, by default, `-speed` is `1`.
 
 | Speed | New Size | Saved | Time |
 | ---   | ---      | ---   | ---  |
