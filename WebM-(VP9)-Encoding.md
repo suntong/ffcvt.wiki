@@ -121,7 +121,7 @@ Saved:    52%
 The original file is the **HD 720p** (mov, 2.0) version, tears_of_steel_720p.mov, **354** MB in size. 
 
 | CRF | New Size | Saved | Time |
-| --- | ---          | ---       | --- |
+| --- | ---      | ---   | ---  |
 | 30 | 167 | 52% | 1h51m12 | 
 | 33 | 133 | 62% | 1h44m5 | 
 | 37 | 110 | 69% | 1h40m |
@@ -134,3 +134,20 @@ The following present the `crf` comparison data from above list in graph. Clicki
 [![CRF Comparison](https://i.stack.imgur.com/QUrWV.png)](https://fiddle.jshell.net/1j7d9Loc/4/show/ "CRF Comparison")
 
 As for the results, [because](https://trac.ffmpeg.org/wiki/Encode/YouTube) _"YouTube, Vimeo, and other similar sites will re-encode anything you give it"_, I cannot upload them to anywhere without it being distorted. However, when I looked at the result files myself,  transcoded from the above **HD 720p** (mov, 2.0) version of [Tears of Steel](https://mango.blender.org/download/) (Video: h264, 1280x534, 3857kb/s, 24fps, 24tbr, 24tbn, 48tbc), even the `-crf 46` one looks pretty amazing -- no obvious artifact found in the result file, despite it is merely **14.6%** of the original size! That's very impressive to me. 
+
+## [Speed Settings](https://developers.google.com/media/vp9/the-basics/#quality_and_speed_settings)
+
+> Compressing video is a trade-off between the quality of the output, and the amount of time it takes to create it. Generally speaking, you can always get higher quality by allowing more time to encode, but the time required to get the highest possible quality may be impractical.
+>
+> **-quality**	May be set to good, best, or realtime
+> **-speed**	This parameter has different meanings depending upon whether quality is set to good or realtime. Speed settings 0-4 apply for VoD in good and best, with 0 being the highest quality and 4 being the lowest. Realtime valid values are 5-8; lower numbers mean higher quality
+>
+> Your choices for quality and speed settings may vary depending upon resolution and available processing power. A full set of recommendations can be found in [Recommended Settings](https://developers.google.com/media/vp9/settings/vod/).
+
+| Speed | New Size | Saved | Time |
+| ---   | ---      | ---   | ---  |
+| 0 | 50 | 85% | 4h35m |
+| 1 | 51 | 85% | 1h31m |
+| 2 | 51 | 85% | 56m |
+| 3 | 51 | 85% | 31m |
+| 4 | 51 | 85% | 26m |
