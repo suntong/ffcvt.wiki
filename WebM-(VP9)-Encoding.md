@@ -157,3 +157,5 @@ The following are the results of compressing the above HD 720p (mov, 2.0) versio
 The following present the data from above list in graph. Clicking on it to bring up the interactive graph.
 
 [![Speed Comparison](https://i.stack.imgur.com/TCEa8.png)](https://fiddle.jshell.net/a0xy5oqd/1/show/ "Speed Comparison")
+
+For the record, I didn't find any obvious visual differences between speed 2 and 1, as a general impression, although I didn't do frame to frame image comparison. I'll stick to the default (`-speed 1`) whenever possible, although `-speed 2` is not bad at all visually. 
