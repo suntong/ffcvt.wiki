@@ -153,3 +153,7 @@ The following are the results of compressing the above HD 720p (mov, 2.0) versio
 | 2 | 51 | 85% | 56m |
 | 3 | 51 | 85% | 31m |
 | 4 | 51 | 85% | 26m |
+
+The following present the data from above list in graph. Clicking on it to bring up the interactive graph.
+
+[![Speed Comparison](https://i.stack.imgur.com/TCEa8.png)](https://fiddle.jshell.net/a0xy5oqd/1/show/ "Speed Comparison")
