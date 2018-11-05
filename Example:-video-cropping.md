@@ -1,5 +1,5 @@
 
-## extract image frames
+## Extract image frames
 
 First, use the fastest way to extract frame images using ffmpeg, one frame per minute for 10 frames:
 
