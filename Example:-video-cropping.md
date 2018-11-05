@@ -32,4 +32,4 @@ To crop 45 pixels from the top, and 45 from the bottom, and from a particular po
 * The filter will automatically center the crop if `x` and `y` are omitted such as in this example.
 * Try out the out.webm, if all is well, then start the real cropping without the limited duration. 
 
-    date; nice ffcvt -nc -debug 1 -d . -w $FFCVT_DST -p -- -filter:v "crop=in_w:in_h-90"; date
+      date; nice ffcvt -nc -debug 1 -d . -w $FFCVT_DST -p -- -filter:v "crop=in_w:in_h-90"; date
