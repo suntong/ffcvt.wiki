@@ -3,12 +3,12 @@ https://stackoverflow.com/questions/10957412/fastest-way-to-extract-frames-using
 To extract frames using ffmpeg, here's a quick comparison of two different ways to extract one frame per minute from a video 38m07s long:
 
     time ffmpeg -i input.mp4 -filter:v fps=fps=1/60 ffmpeg_%0d.bmp
-1m36.029s
+    1m36.029s
 
 This takes long because ffmpeg parses the entire video file to get the desired frames.
 
     time for i in {0..39} ; do ffmpeg -accurate_seek -ss `echo $i*60.0 | bc` -i input.mp4   -frames:v 1 period_down_$i.bmp ; done
-0m4.689s
+    0m4.689s
 
 This is about 20 times faster. We use fast seeking to go to the desired time index and extract a frame, then call ffmpeg several times for every time index. Note that `-accurate_seek` [is the default](https://ffmpeg.org/ffmpeg.html#Main-options)
 , and make sure you add `-ss` before the input video `-i` option.
