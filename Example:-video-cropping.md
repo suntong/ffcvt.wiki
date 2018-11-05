@@ -14,12 +14,14 @@ sys	0m0.106s
 
 Measure the picture size and determine the cropping:
 
+```
 $ identify period_down_1.jpg
 period_down_1.jpg JPEG 492x360 492x360+0+0 8-bit sRGB 25.7KB 0.000u 0:00.000
 
 display period_down_1.jpg
+```
 
-Decide to crop 45 pixels from the top, and 45 from the bottom:
+Decide to crop 45 pixels from the top, and 45 from the bottom.
 
 ## Cropping
 
