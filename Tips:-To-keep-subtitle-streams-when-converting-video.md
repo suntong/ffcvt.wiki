@@ -39,3 +39,9 @@ See [FFmpeg Wiki: Subtitles][6]
   [5]: https://ffmpeg.org/ffmpeg-filters.html#overlay
   [6]: https://trac.ffmpeg.org/wiki/HowToBurnSubtitlesIntoVideo
   [7]: https://stackoverflow.com/a/12943003/1109017
+
+# Other subtitle related references
+
+- [Extract Subtitles](https://trac.ffmpeg.org/wiki/ExtractSubtitles)
+- [FFMPEG An Intermediate Guide/subtitle options](https://en.wikibooks.org/wiki/FFMPEG_An_Intermediate_Guide/subtitle_options)
+
