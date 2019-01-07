@@ -134,7 +134,24 @@ Input #0, matroska,webm, from 'Sample-with-Subtitle_.mkv':
       _STATISTICS_TAGS-eng: BPS DURATION NUMBER_OF_FRAMES NUMBER_OF_BYTES
 ```
 
-Note that `ffcvt` supports subtitle streams copy by blindly inserting `-c:s copy` into the `ffmpeg` command line, to do the subtitle streams copy. It will copy the subtitle meta-data as well (see above result). If the original subtitle meta-data (e.g., language setting) was wrong somehow, you can use `-metadata:s:s:0 language=eng` to override it. 
+Note that 
+
+- `ffcvt` supports subtitle streams copy by blindly inserting `-c:s copy` into the `ffmpeg` command line, to do the subtitle streams copy. It will copy the subtitle meta-data as well (see above result). If the original subtitle meta-data (e.g., language setting) was wrong somehow, you can use `-metadata:s:s:0 language=eng` to override it. 
+- In order to support subtitle streams copy, the default format of the WebM(VP9) video extension has to be changed. If keep using the `.webm` extension, `ffmpeg` will complain about the following then abort:
+
+```
+$ ffmpeg -i Sample-with-Subtitle.mkv -c:a libopus -b:a 64k -c:v libvpx-vp9 -b:v 0 -crf 37 -c:s copy -ss 00:02:50 -t 0:3:00 Sample-with-Subtitle_.webm
+[libvpx-vp9 @ 0x4066320] v1.4.0-823-g4110a27
+[webm @ 0x40ae020] Codec for stream 2 does not use global headers but container format requires global headers
+[webm @ 0x40ae020] Only VP8 or VP9 video and Vorbis or Opus audio and WebVTT subtitles are supported for WebM.
+Output #0, webm, to 'Sample-with-Subtitle_.webm':
+. . .
+Stream mapping:
+  Stream #0:0 -> #0:0 (hevc (native) -> vp9 (libvpx-vp9))
+  Stream #0:1 -> #0:1 (eac3 (native) -> opus (libopus))
+  Stream #0:2 -> #0:2 (copy)
+Could not write header for output file #0 (incorrect codec parameters ?): Invalid argument
+```
 
 For videos that don't have subtitle streams at all, `ffcvt`(`ffmpeg`) will carry on without erroring out:
 
