@@ -153,7 +153,7 @@ Stream mapping:
 Could not write header for output file #0 (incorrect codec parameters ?): Invalid argument
 ```
 
-For videos that don't have subtitle streams at all, `ffcvt`(`ffmpeg`) will carry on without erroring out:
+- For videos that don't have subtitle streams at all, `ffcvt`(`ffmpeg`) will carry on without erroring out:
 
 ```
 $ ffcvt -f tears_of_steel_720p.mov -force -- -t 0:0:30
