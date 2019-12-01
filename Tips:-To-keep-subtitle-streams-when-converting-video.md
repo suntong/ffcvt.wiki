@@ -44,7 +44,7 @@ See [FFmpeg Wiki: Subtitles][6]
 
 ## No subs
 
-To Disable subtitle output/recording, use `-sn`.
+To disable subtitle output/recording, use `-sn`.
 
 ## Other subtitle related references
 
