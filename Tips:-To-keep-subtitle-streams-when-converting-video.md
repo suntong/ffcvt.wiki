@@ -42,6 +42,10 @@ See [FFmpeg Wiki: Subtitles][6]
   [6]: https://trac.ffmpeg.org/wiki/HowToBurnSubtitlesIntoVideo
   [7]: https://stackoverflow.com/a/12943003/1109017
 
+## No subs
+
+To Disable subtitle output/recording, use `-sn`.
+
 ## Other subtitle related references
 
 - [Extract Subtitles](https://trac.ffmpeg.org/wiki/ExtractSubtitles)
