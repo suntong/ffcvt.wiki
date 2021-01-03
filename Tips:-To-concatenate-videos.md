@@ -28,7 +28,7 @@ export FFCVT_O=' -i 02.mp4 -filter_complex [0:v][0:a][1:v][1:a]concat=n=2:v=1:a=
 nice ffcvt -nc -debug 1 -f 01.mp4
 ```
 
-- For same feed that has been cut into two parts (same a/v encoding), it can even be as simple as:
+- For the same feed that has been cut into two parts (same a/v encoding), it can even be as simple as:
 
   `export FFCVT_O=' -i 02.mp4 -filter_complex concat=n=2:v=1:a=1 -speed 2'`
 
