@@ -35,3 +35,8 @@ nice ffcvt -nc -debug 1 -f 01.mp4
 - To concatenate 3-part videos into one, with encoding, using `ffcvt` (version `v1.6+`):
 
   `export FFCVT_O=' -i 02.mp4 -i 03.mp4 -filter_complex [0:v][0:a][1:v][1:a][2:v][2:a]concat=n=3:v=1:a=1[v][a] -map [v] -map [a] -speed 2'`
+  
+  or, 
+
+  `export FFCVT_O=' -i 02.mp4 -i 03.mp4 -filter_complex concat=n=3:v=1:a=1 -speed 2'`
+
