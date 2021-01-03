@@ -40,17 +40,11 @@ nice ffcvt -nc -debug 1 -f 01.mp4
 
   `export FFCVT_O=' -i 02.mp4 -i 03.mp4 -filter_complex concat=n=3:v=1:a=1 -speed 2'`
 
-  or even, 
-
-  `export FFCVT_O=' -i 02.mp4 -i 03.mp4 -filter_complex concat=n=3:v=1:a=1 -speed 2'`
-
 ## Overlapping case
 
 What if the videos have overlapping sections?
 
-The best option is to cut it first before doing above concatenation:
-
-To cut the first 30 seconds of the second video:
+The best option is to cut it first before doing above concatenation. To cut the first 30 seconds off the second video:
 
 `ffmpeg -ss 30 -i 02.mp4 -c copy Part2-trimmed.avi`
 
