@@ -8,6 +8,11 @@ Download it [here](https://github.com/suntong/ffcvt/releases/), make sure it is 
 - If you don't have a Linux system to use `ffcvt`, here is how to installed the `ffmpeg` it needs under Windows, in just 15 easy steps, taken from [wikihow](https://www.wikihow.com/Install-FFmpeg-on-Windows).
 - Also, refer to other howtos in this wiki for how to use `ffcvt`, e.g., [YouTube encoding](https://github.com/suntong/ffcvt/wiki/Example:-YouTube-Encoding) by using the `-t youtube` option as the convertion type.
 
+Ref:
+
+- https://superuser.com/questions/684955/converting-audio-to-aac-using-ffmpeg
+- https://superuser.com/questions/322354/using-ffmpeg-to-encode-a-raw-video-to-h-264-format
+
 # How to Install FFmpeg on Windows
 
 **Written by** [Jack Lloyd](https://www.wikihow.com/Author/Jack-Lloyd)  
