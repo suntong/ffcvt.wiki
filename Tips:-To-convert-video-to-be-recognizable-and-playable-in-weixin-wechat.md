@@ -6,7 +6,7 @@ But _**now**_, that is history, with the [introduction of the `-t wx` option as 
 Download it [here](https://github.com/suntong/ffcvt/releases/), make sure it is later than [`v1.7.0`](https://github.com/suntong/ffcvt/releases/tag/v1.7.0)
 
 - If you don't have a Linux system to use `ffcvt`, here is how to installed the `ffmpeg` it needs under Windows, in just 15 easy steps, taken from [wikihow](https://www.wikihow.com/Install-FFmpeg-on-Windows).
-- Also, refer to other howtos in this wiki for how to use `ffcvt`.
+- Also, refer to other howtos in this wiki for how to use `ffcvt`, e.g., [YouTube encoding](https://github.com/suntong/ffcvt/wiki/Example:-YouTube-Encoding) by using the `-t youtube` option as the convertion type.
 
 # How to Install FFmpeg on Windows
 
