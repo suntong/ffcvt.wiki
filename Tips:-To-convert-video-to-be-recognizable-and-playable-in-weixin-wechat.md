@@ -8,6 +8,26 @@ Download it [here](https://github.com/suntong/ffcvt/releases/), make sure it is 
 - If you don't have a Linux system to use `ffcvt`, here is how to installed the `ffmpeg` it needs under Windows, in just 15 easy steps, taken from [wikihow](https://www.wikihow.com/Install-FFmpeg-on-Windows).
 - Also, refer to other howtos in this wiki for how to use `ffcvt`, e.g., [YouTube encoding](https://github.com/suntong/ffcvt/wiki/Example:-YouTube-Encoding) by using the `-t youtube` option as the convertion type.
 
+```
+$ nice ffcvt -nc -f LaunchATrashCanWithLiquidNitrogen.mkv -t wx
+
+== Transcoding: LaunchATrashCanWithLiquidNitrogen.mkv
+] ffmpeg -i LaunchATrashCanWithLiquidNitrogen.mkv -speed 2 -af volume=3.2 -c:v libx264 -x264-params crf=33 -c:a aac -b:a 48k -q:a 3 LaunchATrashCanWithLiquidNitrogen_.m4v
+
+Done.
+Org Size: 37666 KB
+New Size: 15121 KB
+Saved:    59% with 22545 KB
+Time: 40.7739939s at 2021-09-09 16:14:33
+
+
+Transcoding completed in 40.7749958s
+Org Size: 36 MB
+New Size: 14 MB
+Saved:    59%
+```
+
+
 Ref:
 
 - https://superuser.com/questions/684955/converting-audio-to-aac-using-ffmpeg
