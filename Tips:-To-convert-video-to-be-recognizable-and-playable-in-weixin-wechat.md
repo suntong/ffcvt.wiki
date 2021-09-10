@@ -33,7 +33,7 @@ As we can see from the following screenshot,
 
 ![image](https://user-images.githubusercontent.com/422244/132874060-650eda80-4cff-4f3f-a54e-f10adb527b5b.png)
 
-Videos over **5 minutes** can be sent (the 05:08 one), and another one, the 06:06 one (source is [here](https://www.youtube.com/watch?v=3K-63xjFiSE)), the length is almost **20 minutes**! 
+Videos over **5 minutes** can be sent (the 05:08pm one, the one having the conversion log as shown above, from the source [here](https://www.youtube.com/watch?v=t9Kch6UdBw4)), and another one, the 06:06pm one (source is [here](https://www.youtube.com/watch?v=3K-63xjFiSE)), the length is almost **20 minutes**! 
 
 Ref:
 
