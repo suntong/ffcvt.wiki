@@ -35,7 +35,7 @@ As we can see from the following screenshot,
 
 Videos over **5 minutes** can be sent (the 05:08pm one, the one having the conversion log as shown above, from the source [here](https://www.youtube.com/watch?v=t9Kch6UdBw4)), and another one, the 06:06pm one (source is [here](https://www.youtube.com/watch?v=3K-63xjFiSE)), the length is almost **20 minutes**! 
 
-However, it turns out that, the above 18:51 video of 22.43M in size is luckiest maximum that I got, as you can see that a shorter but slightly bigger video file was failed to be sent, let alone the previous longer and bigger files (the failed second last was: 0:18:10, 25M, 25410735). 
+However, it turns out that, the above 18:51 video of 22.43M in size is luckiest maximum that I got, as you can see that a shorter but slightly bigger video file was failed to be sent, let alone the previous longer and bigger files (the failed second last was: 0:18:10, 25.4M, 25410735). 
 
 ![image](https://user-images.githubusercontent.com/422244/132921956-8ddb89ae-97ce-4891-ada1-b6f05fe763c5.png)
 
