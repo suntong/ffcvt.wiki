@@ -9,6 +9,8 @@ Download it [here](https://github.com/suntong/ffcvt/releases/), make sure it is 
 - Also, refer to other howtos in this wiki for how to use `ffcvt`, e.g., [YouTube encoding](https://github.com/suntong/ffcvt/wiki/Example:-YouTube-Encoding) by using the `-t youtube` option as the convertion type.
 
 ```
+export FFCVT_O='-speed 2 -af volume=3.2'
+
 $ nice ffcvt -nc -f LaunchATrashCanWithLiquidNitrogen.mkv -t wx
 
 == Transcoding: LaunchATrashCanWithLiquidNitrogen.mkv
@@ -27,6 +29,11 @@ New Size: 14 MB
 Saved:    59%
 ```
 
+As we can see from the following screenshot,
+
+![image](https://user-images.githubusercontent.com/422244/132874060-650eda80-4cff-4f3f-a54e-f10adb527b5b.png)
+
+Videos over **5 minutes** can be sent (the 05:08 one), and another one, the 06:06 one (source is [here](https://www.youtube.com/watch?v=3K-63xjFiSE)), the length is almost **20 minutes**! 
 
 Ref:
 
