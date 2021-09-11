@@ -5,8 +5,13 @@ But _**now**_, that is history, with the [introduction of the `-t wx` option as 
 
 Download it [here](https://github.com/suntong/ffcvt/releases/), make sure it is later than [`v1.7.0`](https://github.com/suntong/ffcvt/releases/tag/v1.7.0)
 
-- If you don't have a Linux system to use `ffcvt`, here is how to installed the `ffmpeg` it needs under Windows, in just 15 easy steps, taken from [wikihow](https://www.wikihow.com/Install-FFmpeg-on-Windows).
+- If you don't have a Linux system to use `ffcvt`, here is how to installed the `ffmpeg` it needs under Windows, in just 15 _easy_ steps, taken from [wikihow](https://www.wikihow.com/Install-FFmpeg-on-Windows), provided that you know how to figure out the rest of the missing dots, as all the documents here are written for Linux/MacOS.
+  * Else install [WSL](https://community.chocolatey.org/packages/wsl) and free yourself from the bondage of Microsoft, and embrace an open world.
+  * There is WSL and there is WSL 2. If you don't know the exact differences between them, then I suggest to install the original WSL. That's what I did, and
+  * All the recent demos are run from within my Debian WSL -- If you don't know whether to choose Debian or Ubuntu, then I suggest to choose Debian.
 - Also, refer to other howtos in this wiki for how to use `ffcvt`, e.g., [YouTube encoding](https://github.com/suntong/ffcvt/wiki/Example:-YouTube-Encoding) by using the `-t youtube` option as the convertion type.
+
+Real-life example:
 
 ```
 export FFCVT_O='-speed 2 -af volume=3.2'
