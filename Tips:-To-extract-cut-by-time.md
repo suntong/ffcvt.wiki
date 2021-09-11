@@ -68,7 +68,7 @@ Time: 2.148489s at 2021-09-11 16:42:16
 
 Notes,
 
-- The source file and the cut-short file can be found in
+- The source file ([credit here](https://www.youtube.com/watch?v=0RXG6VpZ5ZY)) and the cut-short file can be found in
 https://github.com/suntong/ffcvt/issues/7
 - What the above command does is that, it extracted / cut out segments of, 
   * 40-50sec as the first segment,
