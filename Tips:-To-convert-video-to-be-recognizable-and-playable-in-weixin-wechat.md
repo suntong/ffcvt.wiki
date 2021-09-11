@@ -3,7 +3,7 @@
 I found that the `.mp4` file downloaded from youtube cannot be recognizable and playable in weixin/wechat.  
 But _**now**_, that is history, with the [introduction of the `-t wx` option as the convertion type](https://github.com/suntong/ffcvt#release-v170).
 
-Download it [here](https://github.com/suntong/ffcvt/releases/), make sure it is later than [`v1.7.0`](https://github.com/suntong/ffcvt/releases/tag/v1.7.0)
+Download it [here](https://github.com/suntong/ffcvt/releases/), make sure it is [`v1.7.0`](https://github.com/suntong/ffcvt/releases/tag/v1.7.0) or newer.
 
 - If you don't have a Linux system to use `ffcvt`, here is how to installed the `ffmpeg` it needs under Windows, in just 15 _easy_ steps, taken from [wikihow](https://www.wikihow.com/Install-FFmpeg-on-Windows), provided that you know how to figure out the rest of the missing dots, as all the documents here are written for Linux/MacOS.
   * Else install [WSL](https://community.chocolatey.org/packages/wsl) and free yourself from the bondage of Microsoft, and embrace an open world.
