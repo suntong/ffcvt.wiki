@@ -42,3 +42,43 @@ Note, from `ffmpeg -help`:
 -to time_stop       record or transcode stop time
 ```
 
+## Extract/Cut out multiple segments
+
+If you want to extract / cut out multiple segments by time, then however, using `ffmpeg` alone, just like [golopot put it](https://superuser.com/a/682534/203539), _"is very unhuman"_. However, `ffcvt` is here to help:
+
+```sh
+export FFCVT_CRF=33.8 FFCVT_O='-speed 2'
+
+FFCVT_FTC=Nice_scenic_videos_from_dashcam_With_Evening_sunset_view.webm
+
+$ nice ffcvt -nc -f "$FFCVT_FTC" -t wx -C 00:00:40-00:00:50 -C 00:00:53-00:00:56 -C ' 00:03:10 - 00:03:12 ' -C 00:03:36-
+
+== Transcoding: Nice_scenic_videos_from_dashcam_With_Evening_sunset_view.webm
+] ffmpeg -i Nice_scenic_videos_from_dashcam_With_Evening_sunset_view.webm -speed 2 -c:v libx264 -x264-params crf=33.8 -c:a aac -b:a 48k -q:a 3 -filter_complex [0:v]trim=start=40:end=50,setpts=PTS-STARTPTS[v0];[0:a]atrim=start=40:end=50,asetpts=PTS-STARTPTS[a0];[0:v]trim=start=53:end=56,setpts=PTS-STARTPTS[v1];[0:a]atrim=start=53:end=56,asetpts=PTS-STARTPTS[a1];[0:v]trim=start=190:end=192,setpts=PTS-STARTPTS[v2];[0:a]atrim=start=190:end=192,asetpts=PTS-STARTPTS[a2];[0:v]trim=start=216,setpts=PTS-STARTPTS[v3];[0:a]atrim=start=216,asetpts=PTS-STARTPTS[a3];[v0][a0][v1][a1][v2][a2][v3][a3]concat=n=4:v=1:a=1[vo][ao] -map [vo] -map [ao] Nice_scenic_videos_from_dashcam_With_Evening_sunset_view_.m4v
+
+Done.
+Org Size: 9765 KB
+New Size: 628 KB
+Saved:    93% with 9137 KB
+Time: 2.148489s at 2021-09-11 16:42:16
+```
+
+Notes,
+
+- The source file and the cut-short file can be found in
+https://github.com/suntong/ffcvt/issues/7
+- What the above command does is that, it extracted / cut out segments of, 
+  * 40-50sec as the first segment,
+  * 53-56sec as the second segment,
+  * 00:03:10 - 00:03:12 as the third segment, and
+  * 00:03:36 till the end as the last segment
+- And as you can see that, the time format for the segments has to be strictly in the `hh:mm:ss` format.  
+  Even tiny slightly variation will fail:
+
+```sh
+$ ffcvt -C '0:3:10-0:3:12'
+start - Cut range 0 format error for '0:3:10-0:3:12'
+
+$ ffcvt -C '00:03:10-0:3:12'
+end - Cut range 0 format error for '00:03:10-0:3:12'
+```
