@@ -63,6 +63,9 @@ Saved:    93% with 9137 KB
 Time: 2.148489s at 2021-09-11 16:42:16
 ```
 
+![image](https://user-images.githubusercontent.com/422244/132961999-159e3e95-ec43-4e7e-8514-d929a7c8414b.png)
+
+
 Notes,
 
 - The source file and the cut-short file can be found in
