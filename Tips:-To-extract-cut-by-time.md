@@ -84,6 +84,9 @@ start - Cut range 0 format error for '0:3:10-0:3:12'
 
 $ ffcvt -C '00:03:10-0:3:12'
 end - Cut range 0 format error for '00:03:10-0:3:12'
+
+$ ffcvt -C 00:03:10        
+pair - Cut range 0 format error for '00:03:10'
 ```
 
 Here is the online help part:
