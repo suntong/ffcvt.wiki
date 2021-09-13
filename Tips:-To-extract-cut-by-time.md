@@ -42,6 +42,42 @@ Note, from `ffmpeg -help`:
 -to time_stop       record or transcode stop time
 ```
 
+#### Trim using start / stop times and keep subtitle in sync
+
+To carve from the video and keep subtitle in sync using `ffcvt`:
+
+
+```sh
+export FFCVT_CRF=33.8 FFCVT_O='-speed 2'
+
+FFCVT_FTC=HowToFreelineSkates_Step4UpHILL.webm
+cut_from=00:1:30
+cut_to=0:8:37
+
+date; nice ffcvt -nc -f "$FFCVT_FTC" -w $FFCVT_DST/files -t wx -- -hide_banner -vf subtitles=HowToFreelineSkates_Step4UpHILL.vtt -ss $cut_from -to $cut_to
+Mon Sep 13 13:09:45 EDT 2021
+
+== Transcoding: HowToFreelineSkates_Step4UpHILL.webm
+] ffmpeg -i HowToFreelineSkates_Step4UpHILL.webm -speed 2 -af volume=3.2 -c:v libx264 -x264-params crf=33 -c:a aac -b:a 48k -q:a 3 -hide_banner -vf subtitles=HowToFreelineSkates_Step4UpHILL.vtt -ss 00:1:30 -to 0:8:37 /d/Prj/cvt/files/HowToFreelineSkates_Step4UpHILL.m4v
+
+Done.
+Org Size: 24420 KB
+New Size: 15802 KB
+Saved:    35% with 8618 KB
+Time: 32.2243189s at 2021-09-13 13:10:17
+
+
+Transcoding completed in 32.2251574s
+Org Size: 23 MB
+New Size: 15 MB
+Saved:    35%
+```
+
+Check out the result at
+
+https://user-images.githubusercontent.com/422244/133138534-5586fea8-ce80-4d76-a1ef-43316b2a7ff8.mp4
+
+
 ## Extract/Cut out multiple segments
 
 If you want to extract / cut out multiple segments by time, then however, using `ffmpeg` alone, just like [golopot put it](https://superuser.com/a/682534/203539), _"is very unhuman"_. However, `ffcvt` is here to help:
