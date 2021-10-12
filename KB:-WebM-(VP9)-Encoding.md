@@ -159,3 +159,41 @@ The following present the data from above list in graph. Clicking on it to bring
 [![Speed Comparison](https://i.stack.imgur.com/TCEa8.png)](https://fiddle.jshell.net/a0xy5oqd/1/show/ "Speed Comparison")
 
 For the record, I didn't find any obvious visual differences between speed 2 and 1, as a general impression, although I didn't do frame to frame image comparison. I'll stick to the default (`-speed 1`) whenever possible, although `-speed 2` is not bad at all visually. 
+
+## Converting Examples
+
+### Modern.Love.2019.S02
+
+This result is so amazing that I feel like I have to document it, as I've compressed it down to only **3%** of the original size and the result _still_ looks good to me. 
+
+```
+$ date; nice ffcvt -nc -debug 1 -d . -w $FFCVT_DST $FFCVT_p2c $FFCVT_E -- -auto-alt-ref 1 -lag-in-frames 18 -error-resilient 1 -frame-parallel 1 -tile-columns 3 -threads 4 -vf "scale=iw/2:-2"; date
+
+== Transcoding [1/8]: 'Modern.Love.2019.S02E01.1080p.WEB.H264-GLHF.mkv'
+   under .
+] ffmpeg -i ./Modern.Love.2019.S02E01.1080p.WEB.H264-GLHF.mkv -speed 2 -af volume=1.6,channelmap=channel_layout=5.1 -map 0:v -c:v libvpx-vp9 -b:v 0 -crf 45 -map 0:a:m:language:eng -c:a libopus -b:a 64k -map 0:s:m:language:eng -map 0:s:m:language:chi -c:s copy -auto-alt-ref 1 -lag-in-frames 18 -error-resilient 1 -frame-parallel 1 -tile-columns 3 -threads 4 -vf scale=iw/2:-2 /.../cvt/Modern.Love.2019.S02/Modern.Love.2019.S02E01.1080p.WEB.H264-GLHF.mkv
+
+Done.
+Org Size: 2449523 KB
+New Size: 67257 KB
+Saved:    97% with 2382266 KB
+Time: 36m38.0382534s at 2021-10-12 11:01:51
+
+Time taken so far 36m38.04001s
+Finishing the remaining 87% in 4h16m26.280984576s
+
+== Transcoding [2/8]: 'Modern.Love.2019.S02E02.1080p.WEB.H264-GGEZ.mkv'
+   under .
+] ffmpeg -i ./Modern.Love.2019.S02E02.1080p.WEB.H264-GGEZ.mkv -speed 2 -af volume=1.6,channelmap=channel_layout=5.1 -map 0:v -c:v libvpx-vp9 -b:v 0 -crf 45 -map 0:a:m:language:eng -c:a libopus -b:a 64k -map 0:s:m:language:eng -map 0:s:m:language:chi -c:s copy -auto-alt-ref 1 -lag-in-frames 18 -error-resilient 1 -frame-parallel 1 -tile-columns 3 -threads 4 -vf scale=iw/2:-2 /.../cvt/Modern.Love.2019.S02/Modern.Love.2019.S02E02.1080p.WEB.H264-GGEZ.mkv
+
+Done.
+Org Size: 2552965 KB
+New Size: 52622 KB
+Saved:    97% with 2500343 KB
+Time: 40m36.0955422s at 2021-10-12 11:42:27
+
+Time taken so far 1h17m14.1359031s
+Finishing the remaining 75% in 3h51m42.40858112s
+```
+
+Hope someday you can grab a copy of Modern.Love.2019.S02, and try the above command and see for yourself. 
