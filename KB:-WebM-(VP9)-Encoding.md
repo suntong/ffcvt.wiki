@@ -197,3 +197,14 @@ Finishing the remaining 75% in 3h51m42.40858112s
 ```
 
 Hope someday you can grab a copy of Modern.Love.2019.S02, and try the above command and see it for yourself. 
+
+_Update:_
+
+Modern.Love.2019.S02E01.1080p.WEB.H264-GLHF.mkv
+65.68MB
+
+Download Links👇
+Link 1: https://uploadbot2.cf/dlutb/adljcxeyd0oy/Modern.Love.2019.S02E01.1080p.WEB.H264_GLHF.mkv
+Link 2: https://uptobox.com/adljcxeyd0oy
+
+Don't know how long the links will be available though. 
