@@ -196,4 +196,4 @@ Time taken so far 1h17m14.1359031s
 Finishing the remaining 75% in 3h51m42.40858112s
 ```
 
-Hope someday you can grab a copy of Modern.Love.2019.S02, and try the above command and see for yourself. 
+Hope someday you can grab a copy of Modern.Love.2019.S02, and try the above command and see it for yourself. 
