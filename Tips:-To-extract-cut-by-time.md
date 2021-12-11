@@ -45,6 +45,10 @@ Note, from `ffmpeg -help`:
 Sample:
 
 ```
+ FFCVT_FTC='Shoulder Pain Relief Stretches in 5 Minute.mkv' 
+ cut_from=1:22
+ cut_to=7:51
+
 $ date; nice ffcvt -nc -f "$FFCVT_FTC" -t wx -- -ss $cut_from -to $cut_to
 Sat Dec 11 15:32:10 EST 2021
 
