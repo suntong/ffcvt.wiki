@@ -42,6 +42,28 @@ Note, from `ffmpeg -help`:
 -to time_stop       record or transcode stop time
 ```
 
+Sample:
+
+```
+$ date; nice ffcvt -nc -f "$FFCVT_FTC" -t wx -- -ss $cut_from -to $cut_to
+Sat Dec 11 15:32:10 EST 2021
+
+== Transcoding: Shoulder Pain Relief Stretches in 5 Minute.mkv
+] ffmpeg -i Shoulder Pain Relief Stretches in 5 Minute.mkv -speed 2 -c:v libx264 -x264-params crf=33.8 -c:a aac -b:a 48k -q:a 3 -ss 1:22 -to 7:51 Shoulder Pain Relief Stretches in 5 Minute_.m4v
+
+Done.
+Org Size: 12537 KB
+New Size: 8060 KB
+Saved:    35% with 4477 KB
+Time: 11.129677978s at 2021-12-11 15:32:21
+
+
+Transcoding completed in 11.129997814s
+Org Size: 12 MB
+New Size: 7 MB
+Saved:    35%
+```
+
 #### Trim using start / stop times and keep subtitle in sync
 
 To carve from the video and keep subtitle in sync using `ffcvt`:
