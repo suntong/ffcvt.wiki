@@ -6,6 +6,8 @@
 
   `ffmpeg -safe 0 -f concat -i <(find . -type f -name '*.mp4' -printf "file '$PWD/%p'\n" | sort) -c copy output.mkv`
 
+(as per the [FFmpeg wiki](http://ffmpeg.org/trac/ffmpeg/wiki/How%20to%20concatenate%20%28join,%20merge%29%20media%20files). The process substitution `<( )` creates a file descriptor on the fly, which `ffmpeg` can read. This file will contain the path to every `.wav` file in the current directory. We have to prefix it with `$(pwd)` to get the correct path relative to your current directory, instead of relative to the file descriptor.)
+
   or, 
 
   `ffmpeg -i "concat:File1.mp4|File2.mp4" -c:v copy -c:a copy -codec copy .output.mp4`
@@ -18,6 +20,15 @@ Check the following for more explanations and discussions.
 
 - [here](https://stackoverflow.com/questions/7333232/), and
 - [here](https://superuser.com/a/1571689/203539)
+
+### Special case: To concatenate WAV files
+
+The above creating file descriptor on the fly approach would still work, but the best option for wav is to use [sox](http://sox.sourceforge.net/):
+
+    $ sox short1.wav short2.wav short3.wav long.wav
+
+Solution comes from [here, How to append a bunch of .wav files](https://superuser.com/questions/571463/how-do-i-append-a-bunch-of-wav-files-while-retaining-not-zero-padded-numeric)
+
 
 ## ffcvt solution
 
