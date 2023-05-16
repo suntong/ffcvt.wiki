@@ -44,7 +44,7 @@ Hence,
 **A440** (also known as **Stuttgart pitch**[\[1\]](https://en.wikipedia.org/wiki/A440_(pitch_standard)#cite_note-1)) is the [musical pitch](https://en.wikipedia.org/wiki/Pitch_(music)) corresponding to an audio frequency of 440 [Hz](https://en.wikipedia.org/wiki/Hertz), which serves as a tuning standard for the [musical note](https://en.wikipedia.org/wiki/Musical_note) of [A](https://en.wikipedia.org/wiki/A_(musical_note)) above [middle C](https://en.wikipedia.org/wiki/Middle_C), or **A4** in [scientific pitch notation](https://en.wikipedia.org/wiki/Scientific_pitch_notation). It is standardized by the [International Organization for Standardization](https://en.wikipedia.org/wiki/International_Organization_for_Standardization) as **ISO 16**. While other frequencies have been (and occasionally still are) used to tune the first A above middle C, A440 is now commonly used as a reference frequency to calibrate acoustic equipment and to tune [pianos](https://en.wikipedia.org/wiki/Piano), [violins](https://en.wikipedia.org/wiki/Violin), and other [musical instruments](https://en.wikipedia.org/wiki/Musical_instrument).
 
 
-### What about the "philosophical pitch"
+### What about the "philosophical/scientific pitch"
 
 https://en.wikipedia.org/w/index.php?title=C_(musical_note)
 
