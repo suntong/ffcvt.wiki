@@ -10,7 +10,7 @@
 
   or, 
 
-  `ffmpeg -i "concat:File1.mp4|File2.mp4" -c:v copy -c:a copy -codec copy .output.mp4`
+  `ffmpeg -i "concat:File1.mp4|File2.mp4" -codec copy .output.mp4`
 
 - To concatenate 2-part videos into one, with encoding:
 
