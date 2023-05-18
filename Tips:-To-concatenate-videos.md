@@ -2,15 +2,34 @@
 
 ## pure ffmpeg solution
 
-- To concatenate 2-part videos into one, without re-encoding:
+- To concatenate videos into one, without re-encoding and in a single step:
 
   `ffmpeg -safe 0 -f concat -i <(find . -type f -name '*.mp4' -printf "file '$PWD/%p'\n" | sort) -c copy output.mkv`
 
-(as per the [FFmpeg wiki](http://ffmpeg.org/trac/ffmpeg/wiki/How%20to%20concatenate%20%28join,%20merge%29%20media%20files). The process substitution `<( )` creates a file descriptor on the fly, which `ffmpeg` can read. This file will contain the path to every `.wav` file in the current directory. We have to prefix it with `$(pwd)` to get the correct path relative to your current directory, instead of relative to the file descriptor.)
+  (as per the [FFmpeg wiki](http://ffmpeg.org/trac/ffmpeg/wiki/How%20to%20concatenate%20%28join,%20merge%29%20media%20files). The process substitution `<( )` creates a file descriptor on the fly, which `ffmpeg` can read. This file will contain the path to every `.wav` file in the current directory. We have to prefix it with `$(pwd)` to get the correct path relative to your current directory, instead of relative to the file descriptor.)
 
-  or, 
+  One special case, to repeat the same video 3 times:
+
+      ffmpeg -safe 0 -f concat -i <(jot -b "file $(pwd)/video.mp4" 3) -c copy output.mp4
+
+- To break it into less automatic but more controllable way, 
+
+  1. Make a file containing all the files to join, ex `parts.txt` containing:
+
+      
+         file video1.mkv
+         file 'video2 with space in name.mkv'
+         # file videox.mkv, make it a comment to exclude
+
+  2. Join the files using the concat demuxer (The `-safe 0` above is not required as the paths are relative)
+
+         ffmpeg -f concat -i parts.txt -c copy video.mkv 
+
+  Note that there has been a suggestion of this form:
 
   `ffmpeg -i "concat:File1.mp4|File2.mp4" -codec copy .output.mp4`
+
+  but I tried it and it is not working for me.
 
 - To concatenate 2-part videos into one, with encoding:
 
