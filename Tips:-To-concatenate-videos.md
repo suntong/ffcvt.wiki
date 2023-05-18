@@ -6,7 +6,7 @@
 
   `ffmpeg -safe 0 -f concat -i <(find . -type f -name '*.mp4' -printf "file '$PWD/%p'\n" | sort) -c copy output.mkv`
 
-  (as per the [FFmpeg wiki](http://ffmpeg.org/trac/ffmpeg/wiki/How%20to%20concatenate%20%28join,%20merge%29%20media%20files). The process substitution `<( )` creates a file descriptor on the fly, which `ffmpeg` can read. This file will contain the path to every `.wav` file in the current directory. We have to prefix it with `$(pwd)` to get the correct path relative to your current directory, instead of relative to the file descriptor.)
+  (as per the [FFmpeg wiki](http://ffmpeg.org/trac/ffmpeg/wiki/How%20to%20concatenate%20%28join,%20merge%29%20media%20files). The process substitution `<( )` creates a file descriptor on the fly, which `ffmpeg` can read. This file will contain the path to every `.mp4` file in the current directory. And, we have to prefix it with `$(pwd)` to get the correct path relative to the current directory, instead of relative to the file descriptor.)
 
   One special case, to repeat the same video 3 times:
 
