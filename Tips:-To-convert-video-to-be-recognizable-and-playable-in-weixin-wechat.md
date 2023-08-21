@@ -3,6 +3,16 @@
 I found that the `.mp4` file downloaded from youtube cannot be recognizable and playable in weixin/wechat.  
 But _**now**_, that is history, with the [introduction of the `-t wx` option as the convertion type](https://github.com/suntong/ffcvt#release-v170).
 
+**UPDATE:**
+
+With [Release v1.12.0](https://github.com/suntong/ffcvt#release-v1120), it is now able to have specific CRF environment variable for `libx26?` types, which is what the `wx` type bases on. I.E., to override the default CRF setting, use:
+
+`export FFCVT_CRF4=33.8`
+
+Or whatever you like (the greater the value is, the less video quality retained, thus the less space the result file will take).
+
+### How to use
+
 Download it [here](https://github.com/suntong/ffcvt/releases/), make sure it is [`v1.7.0`](https://github.com/suntong/ffcvt/releases/tag/v1.7.0) or newer.
 
 - If you don't have a Linux system to use `ffcvt`, here is how to installed the `ffmpeg` it needs under Windows, in just 15 _easy_ steps, taken from [wikihow](https://www.wikihow.com/Install-FFmpeg-on-Windows), provided that you know how to figure out the rest of the missing dots, as all the documents here are written for Linux/MacOS.
@@ -16,7 +26,7 @@ Real-life example:
 ```
 export FFCVT_O='-speed 2 -af volume=3.2'
 
-$ nice ffcvt -nc -f LaunchATrashCanWithLiquidNitrogen.mkv -t wx
+$ nice ffcvt -nc -t wx -f LaunchATrashCanWithLiquidNitrogen.mkv
 
 == Transcoding: LaunchATrashCanWithLiquidNitrogen.mkv
 ] ffmpeg -i LaunchATrashCanWithLiquidNitrogen.mkv -speed 2 -af volume=3.2 -c:v libx264 -x264-params crf=33 -c:a aac -b:a 48k -q:a 3 LaunchATrashCanWithLiquidNitrogen_.m4v
