@@ -1,3 +1,44 @@
+### [Diatonic scale](https://en.wikipedia.org/wiki/Diatonic_scale)
+
+https://en.wikipedia.org/wiki/Diatonic_scale
+
+In [music theory](https://en.wikipedia.org/wiki/Music_theory), a diatonic scale is any [heptatonic scale](https://en.wikipedia.org/wiki/Heptatonic_scale) that includes five [whole steps](https://en.wikipedia.org/wiki/Whole_step) (whole tones) and two [half steps](https://en.wikipedia.org/wiki/Half_step) (semitones) in each octave, in which the two half steps are separated from each other by either two or three whole steps, depending on their position in the scale. This pattern ensures that, in a diatonic scale spanning more than one octave, all the half steps are [maximally separated](https://en.wikipedia.org/wiki/Maximal_evenness) from each other (i.e. separated by at least two whole steps).
+
+The seven [pitches](https://en.wikipedia.org/wiki/Pitch_(music)) of any diatonic scale can also be obtained by using a [chain](https://en.wikipedia.org/wiki/Interval_cycle) of six [perfect fifths](https://en.wikipedia.org/wiki/Perfect_fifth). For instance, the seven [natural](https://en.wikipedia.org/wiki/Natural_(music)) pitch classes that form the C-[major scale](https://en.wikipedia.org/wiki/Major_scale) can be obtained from a stack of perfect fifths starting from F:
+
+F–C–G–D–A–E–B
+
+Any sequence of seven successive [natural notes](https://en.wikipedia.org/wiki/Natural_note), such as C–D–E–F–G–A–B, and any [transposition](https://en.wikipedia.org/wiki/Transposition_(music)) thereof, is a diatonic scale. Modern [musical keyboards](https://en.wikipedia.org/wiki/Musical_keyboard) are designed so that the white-key notes form a diatonic scale, though transpositions of this diatonic scale require one or more black keys. A diatonic scale can be also described as two [tetrachords](https://en.wikipedia.org/wiki/Tetrachord) separated by a whole tone.
+
+### The equal-tempered chromatic scale
+
+https://en.wikipedia.org/wiki/Twelfth_root_of_two#The_equal-tempered_chromatic_scale
+
+A [musical interval](https://en.wikipedia.org/wiki/Interval_(music)) is a ratio of frequencies and the [equal-tempered](https://en.wikipedia.org/wiki/Equal_temperament) chromatic scale divides the [octave](https://en.wikipedia.org/wiki/Octave) (which has a ratio of 2:1) into twelve equal parts. Each note has a frequency that is 21⁄12 times that of the one below it.[[citation needed](https://en.wikipedia.org/wiki/Wikipedia:Citation_needed)]
+
+Applying this value successively to the tones of a chromatic scale, starting from A above [middle C](https://en.wikipedia.org/wiki/Middle_C) (known as [A4](https://en.wikipedia.org/wiki/A440_(pitch_standard))) with a frequency of 440 Hz, produces the following sequence of [pitches](https://en.wikipedia.org/wiki/Pitch_(music)):
+
+. . . 
+
+#### Coefficient (to six places)
+
+```
+1.059463094359
+1.122462048308
+1.189207115001
+1.259921049893
+1.334839854168
+1.414213562370
+1.498307076873
+1.587401051964
+1.681792830503
+1.781797436275
+1.887748625357
+2
+```
+
+The final A (A5: 880 Hz) is exactly twice the frequency of the lower A (A4: 440 Hz), that is, one octave higher.
+
 
 ### Frequency Chart for Octave 4
 
