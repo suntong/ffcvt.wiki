@@ -25,4 +25,7 @@ and
 👇  
 👇  
 👇  
+👇  
+👇  
+👇  
 Click on the right to see more tip pages 👉 👉 
