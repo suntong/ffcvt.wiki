@@ -106,7 +106,7 @@ https://user-images.githubusercontent.com/422244/133138534-5586fea8-ce80-4d76-a1
 
 ## Extract/Cut out multiple segments
 
-If you want to extract / cut out multiple segments by time, then however, using `ffmpeg` alone, just like [golopot put it](https://superuser.com/a/682534/203539), _"is very unhuman"_. However, `ffcvt` is here to help:
+If you want to extract (cut out) multiple segments by time, then however, using `ffmpeg` alone, just like [golopot put it](https://superuser.com/a/682534/203539), _"is very unhuman"_. However, `ffcvt` is here to help:
 
 ```sh
 export FFCVT_CRF=33.8 FFCVT_O='-speed 2'
@@ -130,6 +130,7 @@ Time: 2.148489s at 2021-09-11 16:42:16
 
 Notes,
 
+- The `-C` here means, _Cut segment(s) out **to keep**_, not the other way around.
 - The source file ([credit here](https://www.youtube.com/watch?v=0RXG6VpZ5ZY)) and the cut-short file can be found in
 https://github.com/suntong/ffcvt/issues/7
 - What the above command does is that, it extracted / cut out segments of, 
