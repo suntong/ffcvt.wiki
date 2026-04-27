@@ -1,3 +1,14 @@
+### Extract a single frame using ffmpeg
+
+```sh
+# 提取第5、15、25秒的帧 (Extract at 5、15、25sec)
+ffmpeg -i input.mp4 -ss 00:00:05 -vframes 1 -q:v 2 frame_5s.png
+ffmpeg -i input.mp4 -ss 00:00:15 -vframes 1 -q:v 2 frame_15s.png
+ffmpeg -i input.mp4 -ss 00:00:25 -vframes 1 -q:v 2 frame_25s.png
+```
+
+### One frame per minute
+
 https://stackoverflow.com/questions/10957412/fastest-way-to-extract-frames-using-ffmpeg
 
 To extract frames using ffmpeg, here's a quick comparison of two different ways to extract one frame per minute from a video 38m07s long:
