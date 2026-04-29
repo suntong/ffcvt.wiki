@@ -13,6 +13,27 @@ To use ffmpeg to horizontal flip the video, and together with other common opera
 
 `ffmpeg -i input.mp4 -vf "hflip" -c:a copy output.mp4`
 
+### 镜像的同时进行复杂滤镜组合
+
+如需要同时进行其他处理（如缩放、加水印等）：
+
+如缩放 1280x720 ==> 720x406
+
+`ffmpeg -i input.mp4 -vf "scale=720:406,hflip" output.mp4`
+
+缩放（宽度80%，高度80%），然后水平翻转
+
+`ffmpeg -i input.mp4 -vf "scale=iw*0.8:ih*0.8,hflip" output.mp4`
+
+放大至 1280x720
+
+`ffmpeg -i input.mp4 -vf "scale=1280x720,hflip" output.mp4`
+
+缩小至（宽度50%，高度50%），然后水平翻转
+
+`ffmpeg -i input.mp4 -vf "scale=iw/2:ih/2,hflip" output.mp4`
+
+
 ### 镜像的同时进行画面剪裁
 
 `ffmpeg -i input.mp4 -vf "crop=w:h:x:y,hflip" output.mp4`
