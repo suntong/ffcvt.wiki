@@ -99,7 +99,7 @@ x' = 576 - 1 - x，因为翻转，所以翻转后的x=360对应原始x'=576-1-36
 注意：由于[blur]流被裁剪后时间戳可能有问题，我们使用setpts=PTS来保持时间戳。
 
 <details><summary>
-V<br>
+v<br>
 <code>ffmpeg cli command</code><br>
 ^
 </summary><br><pre>
