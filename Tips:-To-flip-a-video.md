@@ -124,7 +124,7 @@ echo "  坐标: (${PRE_FLIP_X}, ${BLUR_Y})"
 echo "  范围: ${PRE_FLIP_X}:${BLUR_Y} ~ $((PRE_FLIP_X+BLUR_W-1)):$((BLUR_Y+BLUR_H-1))"
 echo "========================================"
 
-# 执行处理
+ # 执行处理
 ffmpeg -i "$INPUT" \
   -filter_complex "[0:v]crop=576:800:0:236,split=2[main][blur]; \
                    [blur]crop=${BLUR_W}:${BLUR_H}:${PRE_FLIP_X}:${BLUR_Y},gblur=sigma=${SIGMA},setpts=PTS[blurred]; \
