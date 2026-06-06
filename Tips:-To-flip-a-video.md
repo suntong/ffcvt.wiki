@@ -98,7 +98,11 @@ x' = 576 - 1 - x，因为翻转，所以翻转后的x=360对应原始x'=576-1-36
 ```
 注意：由于[blur]流被裁剪后时间戳可能有问题，我们使用setpts=PTS来保持时间戳。
 
-<details><summary><code>ffmpeg cli command</code></summary><br><pre>
+<details><summary>
+V
+<code>ffmpeg cli command</code>
+^
+</summary><br><pre>
 INPUT="$1"
 OUTPUT="$2"
 SIGMA="${3:-5}"        # 高斯模糊sigma值，默认5
@@ -124,7 +128,7 @@ echo "  坐标: (${PRE_FLIP_X}, ${BLUR_Y})"
 echo "  范围: ${PRE_FLIP_X}:${BLUR_Y} ~ $((PRE_FLIP_X+BLUR_W-1)):$((BLUR_Y+BLUR_H-1))"
 echo "========================================"
 
- # 执行处理
+echo 执行处理
 ffmpeg -i "$INPUT" \
   -filter_complex "[0:v]crop=576:800:0:236,split=2[main][blur]; \
                    [blur]crop=${BLUR_W}:${BLUR_H}:${PRE_FLIP_X}:${BLUR_Y},gblur=sigma=${SIGMA},setpts=PTS[blurred]; \
