@@ -1,4 +1,4 @@
-# Crop a video
+# To crop a video
 
 https://video.stackexchange.com/questions/4563/how-can-i-crop-a-video-with-ffmpeg
 
@@ -74,6 +74,20 @@ This way you can experiment and adjust your cropping without the need to encode,
 
 * Ancient `ffmpeg` builds used `-croptop`, `-cropbottom`, `-cropleft`, `-cropright` options instead of the `crop` filter. If this is the case for you then [get a modern `ffmpeg`][8]. Development is very active and there is no reason to use an antique.
 
+# To scale a video
+
+To scale up input video, from 960x544 to 1280x720.
+
+960×544 是 1.7647，比 16:9（1.7778）"偏高"。放大到宽 1280 时高会变成 544 × (1280/960) = 725.333，多出来的那 5.333 px 其实等价于源端的 4 px（4 × 4/3 = 5.333）。而 960×540 正好是精确 16:9，再放大 4/3 倍就是精确的 1280×720：
+
+`ffmpeg -i in.mp4 -vf "crop=960:540,scale=1280:720:flags=lanczos,setsar=1" -c:v libx264 -crf 18 -c:a copy out.mp4`
+
+注：
+
+- `crop=960:540` 不给 x/y 偏移时默认居中，即上下各裁 2 px（偶数偏移，4:2:0 下不会打乱色度相位）。
+- `crop=w:h:x:y` 里的 y 是裁切窗口的起始行。想保住画面底部（比如有字幕）：crop=960:540:0:4（4 px 全从顶部裁）；想保住顶部：crop=960:540:0:0。(y=0 = 从最顶上开始取 540 行 = 丢掉底部 4 行)。
+- 放大滤镜用 lanczos（上面的 bicubic 也可，lanczos 更锐一点）。
+- 实测（ffmpeg 4.4.2，960×544 源）输出为 1280x720 [SAR 1:1 DAR 16:9]，比例零误差。
 
   [1]: http://i.stack.imgur.com/LAW6C.png
   [2]: http://i.stack.imgur.com/vqW5O.png
