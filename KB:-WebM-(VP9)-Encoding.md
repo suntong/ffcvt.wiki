@@ -1,4 +1,7 @@
 
+**Update:** _For the latest VP9 **successor**, check out [WebM (AV1 AV2) Encoding](https://github.com/suntong/ffcvt/wiki/KB:-WebM-(AV1-AV2)-Encoding)_.
+
+
 ## HEVC vs VP9
 
 [HEVC, aka High Efficiency Video Codec, aka H.265](https://goo.gl/IZrDH2) can produce videos visually comparable to H.264's result, but in [about half the file size](https://trac.ffmpeg.org/wiki/Encode/H.265).
